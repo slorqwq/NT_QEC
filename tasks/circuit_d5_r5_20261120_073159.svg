@@ -1,0 +1,938 @@
+<svg viewBox="0 0 6176 6688"  version="1.1" xmlns="http://www.w3.org/2000/svg">
+<g id="qubit_lines">
+<path id="qubit_line:0" d="M64,64 L6144,64 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="64">q0</text>
+<path id="qubit_line:1" d="M64,128 L6144,128 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="128">q1</text>
+<path id="qubit_line:2" d="M64,192 L6144,192 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="192">q2</text>
+<path id="qubit_line:3" d="M64,256 L6144,256 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="256">q3</text>
+<path id="qubit_line:4" d="M64,320 L6144,320 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="320">q4</text>
+<path id="qubit_line:5" d="M64,384 L6144,384 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="384">q5</text>
+<path id="qubit_line:6" d="M64,448 L6144,448 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="448">q6</text>
+<path id="qubit_line:7" d="M64,512 L6144,512 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="512">q7</text>
+<path id="qubit_line:8" d="M64,576 L6144,576 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="576">q8</text>
+<path id="qubit_line:9" d="M64,640 L6144,640 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="640">q9</text>
+<path id="qubit_line:10" d="M64,704 L6144,704 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="704">q10</text>
+<path id="qubit_line:11" d="M64,768 L6144,768 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="768">q11</text>
+<path id="qubit_line:12" d="M64,832 L6144,832 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="832">q12</text>
+<path id="qubit_line:13" d="M64,896 L6144,896 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="896">q13</text>
+<path id="qubit_line:14" d="M64,960 L6144,960 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="960">q14</text>
+<path id="qubit_line:15" d="M64,1024 L6144,1024 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1024">q15</text>
+<path id="qubit_line:16" d="M64,1088 L6144,1088 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1088">q16</text>
+<path id="qubit_line:17" d="M64,1152 L6144,1152 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1152">q17</text>
+<path id="qubit_line:18" d="M64,1216 L6144,1216 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1216">q18</text>
+<path id="qubit_line:19" d="M64,1280 L6144,1280 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1280">q19</text>
+<path id="qubit_line:20" d="M64,1344 L6144,1344 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1344">q20</text>
+<path id="qubit_line:21" d="M64,1408 L6144,1408 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1408">q21</text>
+<path id="qubit_line:22" d="M64,1472 L6144,1472 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1472">q22</text>
+<path id="qubit_line:23" d="M64,1536 L6144,1536 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1536">q23</text>
+<path id="qubit_line:24" d="M64,1600 L6144,1600 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1600">q24</text>
+<path id="qubit_line:25" d="M64,1664 L6144,1664 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1664">q25</text>
+<path id="qubit_line:26" d="M64,1728 L6144,1728 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1728">q26</text>
+<path id="qubit_line:27" d="M64,1792 L6144,1792 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1792">q27</text>
+<path id="qubit_line:28" d="M64,1856 L6144,1856 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1856">q28</text>
+<path id="qubit_line:29" d="M64,1920 L6144,1920 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1920">q29</text>
+<path id="qubit_line:30" d="M64,1984 L6144,1984 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="1984">q30</text>
+<path id="qubit_line:31" d="M64,2048 L6144,2048 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2048">q31</text>
+<path id="qubit_line:32" d="M64,2112 L6144,2112 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2112">q32</text>
+<path id="qubit_line:33" d="M64,2176 L6144,2176 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2176">q33</text>
+<path id="qubit_line:34" d="M64,2240 L6144,2240 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2240">q34</text>
+<path id="qubit_line:35" d="M64,2304 L6144,2304 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2304">q35</text>
+<path id="qubit_line:36" d="M64,2368 L6144,2368 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2368">q36</text>
+<path id="qubit_line:37" d="M64,2432 L6144,2432 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2432">q37</text>
+<path id="qubit_line:38" d="M64,2496 L6144,2496 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2496">q38</text>
+<path id="qubit_line:39" d="M64,2560 L6144,2560 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2560">q39</text>
+<path id="qubit_line:40" d="M64,2624 L6144,2624 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2624">q40</text>
+<path id="qubit_line:41" d="M64,2688 L6144,2688 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2688">q41</text>
+<path id="qubit_line:42" d="M64,2752 L6144,2752 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2752">q42</text>
+<path id="qubit_line:43" d="M64,2816 L6144,2816 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2816">q43</text>
+<path id="qubit_line:44" d="M64,2880 L6144,2880 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2880">q44</text>
+<path id="qubit_line:45" d="M64,2944 L6144,2944 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="2944">q45</text>
+<path id="qubit_line:46" d="M64,3008 L6144,3008 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3008">q46</text>
+<path id="qubit_line:47" d="M64,3072 L6144,3072 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3072">q47</text>
+<path id="qubit_line:48" d="M64,3136 L6144,3136 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3136">q48</text>
+<path id="qubit_line:49" d="M64,3200 L6144,3200 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3200">q49</text>
+<path id="qubit_line:50" d="M64,3264 L6144,3264 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3264">q50</text>
+<path id="qubit_line:51" d="M64,3328 L6144,3328 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3328">q51</text>
+<path id="qubit_line:52" d="M64,3392 L6144,3392 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3392">q52</text>
+<path id="qubit_line:53" d="M64,3456 L6144,3456 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3456">q53</text>
+<path id="qubit_line:54" d="M64,3520 L6144,3520 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3520">q54</text>
+<path id="qubit_line:55" d="M64,3584 L6144,3584 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3584">q55</text>
+<path id="qubit_line:56" d="M64,3648 L6144,3648 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3648">q56</text>
+<path id="qubit_line:57" d="M64,3712 L6144,3712 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3712">q57</text>
+<path id="qubit_line:58" d="M64,3776 L6144,3776 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3776">q58</text>
+<path id="qubit_line:59" d="M64,3840 L6144,3840 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3840">q59</text>
+<path id="qubit_line:60" d="M64,3904 L6144,3904 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3904">q60</text>
+<path id="qubit_line:61" d="M64,3968 L6144,3968 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="3968">q61</text>
+<path id="qubit_line:62" d="M64,4032 L6144,4032 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4032">q62</text>
+<path id="qubit_line:63" d="M64,4096 L6144,4096 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4096">q63</text>
+<path id="qubit_line:64" d="M64,4160 L6144,4160 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4160">q64</text>
+<path id="qubit_line:65" d="M64,4224 L6144,4224 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4224">q65</text>
+<path id="qubit_line:66" d="M64,4288 L6144,4288 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4288">q66</text>
+<path id="qubit_line:67" d="M64,4352 L6144,4352 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4352">q67</text>
+<path id="qubit_line:68" d="M64,4416 L6144,4416 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4416">q68</text>
+<path id="qubit_line:69" d="M64,4480 L6144,4480 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4480">q69</text>
+<path id="qubit_line:70" d="M64,4544 L6144,4544 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4544">q70</text>
+<path id="qubit_line:71" d="M64,4608 L6144,4608 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4608">q71</text>
+<path id="qubit_line:72" d="M64,4672 L6144,4672 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4672">q72</text>
+<path id="qubit_line:73" d="M64,4736 L6144,4736 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4736">q73</text>
+<path id="qubit_line:74" d="M64,4800 L6144,4800 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4800">q74</text>
+<path id="qubit_line:75" d="M64,4864 L6144,4864 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4864">q75</text>
+<path id="qubit_line:76" d="M64,4928 L6144,4928 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4928">q76</text>
+<path id="qubit_line:77" d="M64,4992 L6144,4992 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="4992">q77</text>
+<path id="qubit_line:78" d="M64,5056 L6144,5056 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5056">q78</text>
+<path id="qubit_line:79" d="M64,5120 L6144,5120 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5120">q79</text>
+<path id="qubit_line:80" d="M64,5184 L6144,5184 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5184">q80</text>
+<path id="qubit_line:81" d="M64,5248 L6144,5248 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5248">q81</text>
+<path id="qubit_line:82" d="M64,5312 L6144,5312 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5312">q82</text>
+<path id="qubit_line:83" d="M64,5376 L6144,5376 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5376">q83</text>
+<path id="qubit_line:84" d="M64,5440 L6144,5440 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5440">q84</text>
+<path id="qubit_line:85" d="M64,5504 L6144,5504 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5504">q85</text>
+<path id="qubit_line:86" d="M64,5568 L6144,5568 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5568">q86</text>
+<path id="qubit_line:87" d="M64,5632 L6144,5632 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5632">q87</text>
+<path id="qubit_line:88" d="M64,5696 L6144,5696 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5696">q88</text>
+<path id="qubit_line:89" d="M64,5760 L6144,5760 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5760">q89</text>
+<path id="qubit_line:90" d="M64,5824 L6144,5824 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5824">q90</text>
+<path id="qubit_line:91" d="M64,5888 L6144,5888 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5888">q91</text>
+<path id="qubit_line:92" d="M64,5952 L6144,5952 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="5952">q92</text>
+<path id="qubit_line:93" d="M64,6016 L6144,6016 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6016">q93</text>
+<path id="qubit_line:94" d="M64,6080 L6144,6080 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6080">q94</text>
+<path id="qubit_line:95" d="M64,6144 L6144,6144 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6144">q95</text>
+<path id="qubit_line:96" d="M64,6208 L6144,6208 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6208">q96</text>
+<path id="qubit_line:97" d="M64,6272 L6144,6272 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6272">q97</text>
+<path id="qubit_line:98" d="M64,6336 L6144,6336 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6336">q98</text>
+<path id="qubit_line:99" d="M64,6400 L6144,6400 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6400">q99</text>
+<path id="qubit_line:100" d="M64,6464 L6144,6464 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6464">q100</text>
+<path id="qubit_line:101" d="M64,6528 L6144,6528 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6528">q101</text>
+<path id="qubit_line:102" d="M64,6592 L6144,6592 " stroke="black"/>
+<text dominant-baseline="central" text-anchor="end" font-family="monospace" font-size="12" x="64" y="6592">q102</text>
+</g>
+<rect x="80" y="6576" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="6592" fill="white">R</text>
+<rect x="80" y="6512" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="6528" fill="white">R</text>
+<rect x="80" y="6448" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="6464" fill="white">R</text>
+<rect x="80" y="6384" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="6400" fill="white">R</text>
+<rect x="80" y="5808" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="5824" fill="white">R</text>
+<rect x="80" y="5872" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="5888" fill="white">R</text>
+<rect x="80" y="5296" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="5312" fill="white">R</text>
+<rect x="80" y="5232" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="5248" fill="white">R</text>
+<rect x="80" y="4656" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="96" y="4672" fill="white">R</text>
+<rect x="144" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="6592">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="6612">0.001</text>
+<rect x="144" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="6528">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="6548">0.001</text>
+<rect x="144" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="6464">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="6484">0.001</text>
+<rect x="144" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="6400">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="6420">0.001</text>
+<rect x="144" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="5824">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="5844">0.001</text>
+<rect x="144" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="5888">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="5908">0.001</text>
+<rect x="144" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="5312">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="5332">0.001</text>
+<rect x="144" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="5248">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="5268">0.001</text>
+<rect x="144" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="160" y="4672">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="160" y="4692">0.001</text>
+<path d="M68,40 L68,32 L188,32 L188,40 " stroke="black" fill="none"/>
+<path d="M68,6648 L68,6656 L188,6656 L188,6648 " stroke="black" fill="none"/>
+<path d="M224,6528 L224,6592 " stroke="black"/>
+<circle cx="224" cy="6592" r="12" stroke="none" fill="black"/>
+<circle cx="224" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M212,6528 L236,6528 M224,6516 L224,6540 " stroke="black"/>
+<path d="M288,6528 L288,6592 " stroke="black"/>
+<rect x="272" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="288" y="6592">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="288" y="6612">0.001</text>
+<rect x="272" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="288" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M288,6400 L288,6464 " stroke="black"/>
+<circle cx="288" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="288" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M276,6400 L300,6400 M288,6388 L288,6412 " stroke="black"/>
+<path d="M352,6400 L352,6464 " stroke="black"/>
+<rect x="336" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="352" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="352" y="6484">0.001</text>
+<rect x="336" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="352" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M352,5824 L352,5888 " stroke="black"/>
+<circle cx="352" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="352" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M340,5888 L364,5888 M352,5876 L352,5900 " stroke="black"/>
+<path d="M416,5824 L416,5888 " stroke="black"/>
+<rect x="400" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="416" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="400" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="416" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="416" y="5908">0.001</text>
+<path d="M416,5248 L416,5312 " stroke="black"/>
+<circle cx="416" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="416" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M404,5248 L428,5248 M416,5236 L416,5260 " stroke="black"/>
+<path d="M480,5248 L480,5312 " stroke="black"/>
+<rect x="464" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="480" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="480" y="5332">0.001</text>
+<rect x="464" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="480" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M196,40 L196,32 L508,32 L508,40 " stroke="black" fill="none"/>
+<path d="M196,6648 L196,6656 L508,6656 L508,6648 " stroke="black" fill="none"/>
+<path d="M544,6464 L544,6528 " stroke="black"/>
+<circle cx="544" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="544" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M532,6528 L556,6528 M544,6516 L544,6540 " stroke="black"/>
+<path d="M608,6464 L608,6528 " stroke="black"/>
+<rect x="592" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="608" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="592" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="608" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="608" y="6548">0.001</text>
+<path d="M608,5824 L608,6400 " stroke="black"/>
+<circle cx="608" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="608" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M596,6400 L620,6400 M608,6388 L608,6412 " stroke="black"/>
+<path d="M672,5824 L672,6400 " stroke="black"/>
+<rect x="656" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="672" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="656" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="672" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="672" y="6420">0.001</text>
+<path d="M736,5312 L736,5888 " stroke="black"/>
+<circle cx="736" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="736" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M724,5888 L748,5888 M736,5876 L736,5900 " stroke="black"/>
+<path d="M800,5312 L800,5888 " stroke="black"/>
+<rect x="784" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="800" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="784" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="800" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="800" y="5908">0.001</text>
+<path d="M800,4672 L800,5248 " stroke="black"/>
+<circle cx="800" cy="4672" r="12" stroke="none" fill="black"/>
+<circle cx="800" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M788,5248 L812,5248 M800,5236 L800,5260 " stroke="black"/>
+<path d="M864,4672 L864,5248 " stroke="black"/>
+<rect x="848" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="864" y="4672">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="848" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="864" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="864" y="5268">0.001</text>
+<path d="M516,40 L516,32 L892,32 L892,40 " stroke="black" fill="none"/>
+<path d="M516,6648 L516,6656 L892,6656 L892,6648 " stroke="black" fill="none"/>
+<rect x="912" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="928" y="6528">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="928" y="6548">0.001</text>
+<rect x="912" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="928" y="6400">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="928" y="6420">0.001</text>
+<rect x="912" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="928" y="5888">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="928" y="5908">0.001</text>
+<rect x="912" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="928" y="5248">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="928" y="5268">0.001</text>
+<rect x="976" y="6512" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="992" y="6528" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="992" y="6508">rec[0]</text>
+<rect x="976" y="6384" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="992" y="6400" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="992" y="6380">rec[1]</text>
+<rect x="976" y="5872" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="992" y="5888" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="992" y="5868">rec[2]</text>
+<rect x="976" y="5232" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="992" y="5248" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="992" y="5228">rec[3]</text>
+<rect x="1040" y="6512" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="1152" y="6528">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="6548">coords=(0,0,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="6508">D0 = rec[0]</text>
+<rect x="1040" y="6384" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="1152" y="6400">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="6420">coords=(1,0,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="6380">D1 = rec[1]</text>
+<rect x="1040" y="5872" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="1152" y="5888">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="5908">coords=(2,0,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="5868">D2 = rec[2]</text>
+<rect x="1040" y="5232" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="1152" y="5248">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="5268">coords=(3,0,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="1152" y="5228">D3 = rec[3]</text>
+<path d="M900,40 L900,32 L1276,32 L1276,40 " stroke="black" fill="none"/>
+<path d="M900,6648 L900,6656 L1276,6656 L1276,6648 " stroke="black" fill="none"/>
+<path d="M1312,6528 L1312,6592 " stroke="black"/>
+<circle cx="1312" cy="6592" r="12" stroke="none" fill="black"/>
+<circle cx="1312" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M1300,6528 L1324,6528 M1312,6516 L1312,6540 " stroke="black"/>
+<path d="M1376,6528 L1376,6592 " stroke="black"/>
+<rect x="1360" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1376" y="6592">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1376" y="6612">0.001</text>
+<rect x="1360" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1376" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M1376,6400 L1376,6464 " stroke="black"/>
+<circle cx="1376" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="1376" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M1364,6400 L1388,6400 M1376,6388 L1376,6412 " stroke="black"/>
+<path d="M1440,6400 L1440,6464 " stroke="black"/>
+<rect x="1424" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1440" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1440" y="6484">0.001</text>
+<rect x="1424" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1440" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M1440,5824 L1440,5888 " stroke="black"/>
+<circle cx="1440" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="1440" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M1428,5888 L1452,5888 M1440,5876 L1440,5900 " stroke="black"/>
+<path d="M1504,5824 L1504,5888 " stroke="black"/>
+<rect x="1488" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1504" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="1488" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1504" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1504" y="5908">0.001</text>
+<path d="M1504,5248 L1504,5312 " stroke="black"/>
+<circle cx="1504" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="1504" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M1492,5248 L1516,5248 M1504,5236 L1504,5260 " stroke="black"/>
+<path d="M1568,5248 L1568,5312 " stroke="black"/>
+<rect x="1552" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1568" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1568" y="5332">0.001</text>
+<rect x="1552" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1568" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M1284,40 L1284,32 L1596,32 L1596,40 " stroke="black" fill="none"/>
+<path d="M1284,6648 L1284,6656 L1596,6656 L1596,6648 " stroke="black" fill="none"/>
+<path d="M1632,6464 L1632,6528 " stroke="black"/>
+<circle cx="1632" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="1632" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M1620,6528 L1644,6528 M1632,6516 L1632,6540 " stroke="black"/>
+<path d="M1696,6464 L1696,6528 " stroke="black"/>
+<rect x="1680" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1696" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="1680" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1696" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1696" y="6548">0.001</text>
+<path d="M1696,5824 L1696,6400 " stroke="black"/>
+<circle cx="1696" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="1696" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M1684,6400 L1708,6400 M1696,6388 L1696,6412 " stroke="black"/>
+<path d="M1760,5824 L1760,6400 " stroke="black"/>
+<rect x="1744" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1760" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="1744" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1760" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1760" y="6420">0.001</text>
+<path d="M1824,5312 L1824,5888 " stroke="black"/>
+<circle cx="1824" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="1824" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M1812,5888 L1836,5888 M1824,5876 L1824,5900 " stroke="black"/>
+<path d="M1888,5312 L1888,5888 " stroke="black"/>
+<rect x="1872" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1888" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="1872" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1888" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1888" y="5908">0.001</text>
+<path d="M1888,4672 L1888,5248 " stroke="black"/>
+<circle cx="1888" cy="4672" r="12" stroke="none" fill="black"/>
+<circle cx="1888" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M1876,5248 L1900,5248 M1888,5236 L1888,5260 " stroke="black"/>
+<path d="M1952,4672 L1952,5248 " stroke="black"/>
+<rect x="1936" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1952" y="4672">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="1936" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="1952" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="1952" y="5268">0.001</text>
+<path d="M1604,40 L1604,32 L1980,32 L1980,40 " stroke="black" fill="none"/>
+<path d="M1604,6648 L1604,6656 L1980,6656 L1980,6648 " stroke="black" fill="none"/>
+<rect x="2000" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2016" y="6528">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2016" y="6548">0.001</text>
+<rect x="2000" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2016" y="6400">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2016" y="6420">0.001</text>
+<rect x="2000" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2016" y="5888">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2016" y="5908">0.001</text>
+<rect x="2000" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2016" y="5248">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2016" y="5268">0.001</text>
+<rect x="2064" y="6512" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2080" y="6528" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2080" y="6508">rec[4]</text>
+<rect x="2064" y="6384" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2080" y="6400" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2080" y="6380">rec[5]</text>
+<rect x="2064" y="5872" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2080" y="5888" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2080" y="5868">rec[6]</text>
+<rect x="2064" y="5232" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="2080" y="5248" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2080" y="5228">rec[7]</text>
+<rect x="2128" y="6512" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="2240" y="6528">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="6548">coords=(0,1,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="6508">D4 = rec[4]</text>
+<rect x="2128" y="6384" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="2240" y="6400">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="6420">coords=(1,1,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="6380">D5 = rec[5]</text>
+<rect x="2128" y="5872" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="2240" y="5888">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="5908">coords=(2,1,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="5868">D6 = rec[6]</text>
+<rect x="2128" y="5232" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="2240" y="5248">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="5268">coords=(3,1,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="2240" y="5228">D7 = rec[7]</text>
+<path d="M1988,40 L1988,32 L2364,32 L2364,40 " stroke="black" fill="none"/>
+<path d="M1988,6648 L1988,6656 L2364,6656 L2364,6648 " stroke="black" fill="none"/>
+<path d="M2400,6528 L2400,6592 " stroke="black"/>
+<circle cx="2400" cy="6592" r="12" stroke="none" fill="black"/>
+<circle cx="2400" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M2388,6528 L2412,6528 M2400,6516 L2400,6540 " stroke="black"/>
+<path d="M2464,6528 L2464,6592 " stroke="black"/>
+<rect x="2448" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2464" y="6592">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2464" y="6612">0.001</text>
+<rect x="2448" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2464" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M2464,6400 L2464,6464 " stroke="black"/>
+<circle cx="2464" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="2464" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M2452,6400 L2476,6400 M2464,6388 L2464,6412 " stroke="black"/>
+<path d="M2528,6400 L2528,6464 " stroke="black"/>
+<rect x="2512" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2528" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2528" y="6484">0.001</text>
+<rect x="2512" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2528" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M2528,5824 L2528,5888 " stroke="black"/>
+<circle cx="2528" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="2528" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M2516,5888 L2540,5888 M2528,5876 L2528,5900 " stroke="black"/>
+<path d="M2592,5824 L2592,5888 " stroke="black"/>
+<rect x="2576" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2592" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="2576" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2592" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2592" y="5908">0.001</text>
+<path d="M2592,5248 L2592,5312 " stroke="black"/>
+<circle cx="2592" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="2592" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M2580,5248 L2604,5248 M2592,5236 L2592,5260 " stroke="black"/>
+<path d="M2656,5248 L2656,5312 " stroke="black"/>
+<rect x="2640" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2656" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2656" y="5332">0.001</text>
+<rect x="2640" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2656" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M2372,40 L2372,32 L2684,32 L2684,40 " stroke="black" fill="none"/>
+<path d="M2372,6648 L2372,6656 L2684,6656 L2684,6648 " stroke="black" fill="none"/>
+<path d="M2720,6464 L2720,6528 " stroke="black"/>
+<circle cx="2720" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="2720" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M2708,6528 L2732,6528 M2720,6516 L2720,6540 " stroke="black"/>
+<path d="M2784,6464 L2784,6528 " stroke="black"/>
+<rect x="2768" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2784" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="2768" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2784" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2784" y="6548">0.001</text>
+<path d="M2784,5824 L2784,6400 " stroke="black"/>
+<circle cx="2784" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="2784" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M2772,6400 L2796,6400 M2784,6388 L2784,6412 " stroke="black"/>
+<path d="M2848,5824 L2848,6400 " stroke="black"/>
+<rect x="2832" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2848" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="2832" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2848" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2848" y="6420">0.001</text>
+<path d="M2912,5312 L2912,5888 " stroke="black"/>
+<circle cx="2912" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="2912" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M2900,5888 L2924,5888 M2912,5876 L2912,5900 " stroke="black"/>
+<path d="M2976,5312 L2976,5888 " stroke="black"/>
+<rect x="2960" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2976" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="2960" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="2976" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="2976" y="5908">0.001</text>
+<path d="M2976,4672 L2976,5248 " stroke="black"/>
+<circle cx="2976" cy="4672" r="12" stroke="none" fill="black"/>
+<circle cx="2976" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M2964,5248 L2988,5248 M2976,5236 L2976,5260 " stroke="black"/>
+<path d="M3040,4672 L3040,5248 " stroke="black"/>
+<rect x="3024" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3040" y="4672">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="3024" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3040" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3040" y="5268">0.001</text>
+<path d="M2692,40 L2692,32 L3068,32 L3068,40 " stroke="black" fill="none"/>
+<path d="M2692,6648 L2692,6656 L3068,6656 L3068,6648 " stroke="black" fill="none"/>
+<rect x="3088" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3104" y="6528">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3104" y="6548">0.001</text>
+<rect x="3088" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3104" y="6400">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3104" y="6420">0.001</text>
+<rect x="3088" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3104" y="5888">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3104" y="5908">0.001</text>
+<rect x="3088" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3104" y="5248">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3104" y="5268">0.001</text>
+<rect x="3152" y="6512" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="3168" y="6528" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3168" y="6508">rec[8]</text>
+<rect x="3152" y="6384" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="3168" y="6400" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3168" y="6380">rec[9]</text>
+<rect x="3152" y="5872" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="3168" y="5888" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3168" y="5868">rec[10]</text>
+<rect x="3152" y="5232" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="3168" y="5248" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3168" y="5228">rec[11]</text>
+<rect x="3216" y="6512" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="3328" y="6528">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="6548">coords=(0,2,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="6508">D8 = rec[8]*rec[0]</text>
+<rect x="3216" y="6384" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="3328" y="6400">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="6420">coords=(1,2,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="6380">D9 = rec[9]*rec[1]</text>
+<rect x="3216" y="5872" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="3328" y="5888">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="5908">coords=(2,2,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="5868">D10 = rec[10]*rec[2]</text>
+<rect x="3216" y="5232" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="3328" y="5248">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="5268">coords=(3,2,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="3328" y="5228">D11 = rec[11]*rec[3]</text>
+<path d="M3076,40 L3076,32 L3452,32 L3452,40 " stroke="black" fill="none"/>
+<path d="M3076,6648 L3076,6656 L3452,6656 L3452,6648 " stroke="black" fill="none"/>
+<path d="M3488,6528 L3488,6592 " stroke="black"/>
+<circle cx="3488" cy="6592" r="12" stroke="none" fill="black"/>
+<circle cx="3488" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M3476,6528 L3500,6528 M3488,6516 L3488,6540 " stroke="black"/>
+<path d="M3552,6528 L3552,6592 " stroke="black"/>
+<rect x="3536" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3552" y="6592">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3552" y="6612">0.001</text>
+<rect x="3536" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3552" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M3552,6400 L3552,6464 " stroke="black"/>
+<circle cx="3552" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="3552" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M3540,6400 L3564,6400 M3552,6388 L3552,6412 " stroke="black"/>
+<path d="M3616,6400 L3616,6464 " stroke="black"/>
+<rect x="3600" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3616" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3616" y="6484">0.001</text>
+<rect x="3600" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3616" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M3616,5824 L3616,5888 " stroke="black"/>
+<circle cx="3616" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="3616" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M3604,5888 L3628,5888 M3616,5876 L3616,5900 " stroke="black"/>
+<path d="M3680,5824 L3680,5888 " stroke="black"/>
+<rect x="3664" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3680" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="3664" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3680" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3680" y="5908">0.001</text>
+<path d="M3680,5248 L3680,5312 " stroke="black"/>
+<circle cx="3680" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="3680" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M3668,5248 L3692,5248 M3680,5236 L3680,5260 " stroke="black"/>
+<path d="M3744,5248 L3744,5312 " stroke="black"/>
+<rect x="3728" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3744" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3744" y="5332">0.001</text>
+<rect x="3728" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3744" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M3460,40 L3460,32 L3772,32 L3772,40 " stroke="black" fill="none"/>
+<path d="M3460,6648 L3460,6656 L3772,6656 L3772,6648 " stroke="black" fill="none"/>
+<path d="M3808,6464 L3808,6528 " stroke="black"/>
+<circle cx="3808" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="3808" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M3796,6528 L3820,6528 M3808,6516 L3808,6540 " stroke="black"/>
+<path d="M3872,6464 L3872,6528 " stroke="black"/>
+<rect x="3856" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3872" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="3856" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3872" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3872" y="6548">0.001</text>
+<path d="M3872,5824 L3872,6400 " stroke="black"/>
+<circle cx="3872" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="3872" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M3860,6400 L3884,6400 M3872,6388 L3872,6412 " stroke="black"/>
+<path d="M3936,5824 L3936,6400 " stroke="black"/>
+<rect x="3920" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3936" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="3920" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="3936" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="3936" y="6420">0.001</text>
+<path d="M4000,5312 L4000,5888 " stroke="black"/>
+<circle cx="4000" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="4000" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M3988,5888 L4012,5888 M4000,5876 L4000,5900 " stroke="black"/>
+<path d="M4064,5312 L4064,5888 " stroke="black"/>
+<rect x="4048" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4064" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="4048" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4064" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4064" y="5908">0.001</text>
+<path d="M4064,4672 L4064,5248 " stroke="black"/>
+<circle cx="4064" cy="4672" r="12" stroke="none" fill="black"/>
+<circle cx="4064" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M4052,5248 L4076,5248 M4064,5236 L4064,5260 " stroke="black"/>
+<path d="M4128,4672 L4128,5248 " stroke="black"/>
+<rect x="4112" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4128" y="4672">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="4112" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4128" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4128" y="5268">0.001</text>
+<path d="M3780,40 L3780,32 L4156,32 L4156,40 " stroke="black" fill="none"/>
+<path d="M3780,6648 L3780,6656 L4156,6656 L4156,6648 " stroke="black" fill="none"/>
+<rect x="4176" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4192" y="6528">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4192" y="6548">0.001</text>
+<rect x="4176" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4192" y="6400">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4192" y="6420">0.001</text>
+<rect x="4176" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4192" y="5888">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4192" y="5908">0.001</text>
+<rect x="4176" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4192" y="5248">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4192" y="5268">0.001</text>
+<rect x="4240" y="6512" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="4256" y="6528" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4256" y="6508">rec[12]</text>
+<rect x="4240" y="6384" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="4256" y="6400" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4256" y="6380">rec[13]</text>
+<rect x="4240" y="5872" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="4256" y="5888" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4256" y="5868">rec[14]</text>
+<rect x="4240" y="5232" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="4256" y="5248" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4256" y="5228">rec[15]</text>
+<rect x="4304" y="6512" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="4416" y="6528">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="6548">coords=(0,3,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="6508">D12 = rec[12]*rec[4]</text>
+<rect x="4304" y="6384" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="4416" y="6400">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="6420">coords=(1,3,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="6380">D13 = rec[13]*rec[5]</text>
+<rect x="4304" y="5872" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="4416" y="5888">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="5908">coords=(2,3,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="5868">D14 = rec[14]*rec[6]</text>
+<rect x="4304" y="5232" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="4416" y="5248">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="5268">coords=(3,3,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="4416" y="5228">D15 = rec[15]*rec[7]</text>
+<path d="M4164,40 L4164,32 L4540,32 L4540,40 " stroke="black" fill="none"/>
+<path d="M4164,6648 L4164,6656 L4540,6656 L4540,6648 " stroke="black" fill="none"/>
+<path d="M4576,6528 L4576,6592 " stroke="black"/>
+<circle cx="4576" cy="6592" r="12" stroke="none" fill="black"/>
+<circle cx="4576" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M4564,6528 L4588,6528 M4576,6516 L4576,6540 " stroke="black"/>
+<path d="M4640,6528 L4640,6592 " stroke="black"/>
+<rect x="4624" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4640" y="6592">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4640" y="6612">0.001</text>
+<rect x="4624" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4640" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M4640,6400 L4640,6464 " stroke="black"/>
+<circle cx="4640" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="4640" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M4628,6400 L4652,6400 M4640,6388 L4640,6412 " stroke="black"/>
+<path d="M4704,6400 L4704,6464 " stroke="black"/>
+<rect x="4688" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4704" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4704" y="6484">0.001</text>
+<rect x="4688" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4704" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M4704,5824 L4704,5888 " stroke="black"/>
+<circle cx="4704" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="4704" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M4692,5888 L4716,5888 M4704,5876 L4704,5900 " stroke="black"/>
+<path d="M4768,5824 L4768,5888 " stroke="black"/>
+<rect x="4752" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4768" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="4752" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4768" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4768" y="5908">0.001</text>
+<path d="M4768,5248 L4768,5312 " stroke="black"/>
+<circle cx="4768" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="4768" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M4756,5248 L4780,5248 M4768,5236 L4768,5260 " stroke="black"/>
+<path d="M4832,5248 L4832,5312 " stroke="black"/>
+<rect x="4816" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4832" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4832" y="5332">0.001</text>
+<rect x="4816" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4832" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<path d="M4548,40 L4548,32 L4860,32 L4860,40 " stroke="black" fill="none"/>
+<path d="M4548,6648 L4548,6656 L4860,6656 L4860,6648 " stroke="black" fill="none"/>
+<path d="M4896,6464 L4896,6528 " stroke="black"/>
+<circle cx="4896" cy="6464" r="12" stroke="none" fill="black"/>
+<circle cx="4896" cy="6528" r="12" stroke="black" fill="white"/>
+<path d="M4884,6528 L4908,6528 M4896,6516 L4896,6540 " stroke="black"/>
+<path d="M4960,6464 L4960,6528 " stroke="black"/>
+<rect x="4944" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4960" y="6464">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="4944" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="4960" y="6528">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="4960" y="6548">0.001</text>
+<path d="M4960,5824 L4960,6400 " stroke="black"/>
+<circle cx="4960" cy="5824" r="12" stroke="none" fill="black"/>
+<circle cx="4960" cy="6400" r="12" stroke="black" fill="white"/>
+<path d="M4948,6400 L4972,6400 M4960,6388 L4960,6412 " stroke="black"/>
+<path d="M5024,5824 L5024,6400 " stroke="black"/>
+<rect x="5008" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5024" y="5824">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="5008" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5024" y="6400">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5024" y="6420">0.001</text>
+<path d="M5088,5312 L5088,5888 " stroke="black"/>
+<circle cx="5088" cy="5312" r="12" stroke="none" fill="black"/>
+<circle cx="5088" cy="5888" r="12" stroke="black" fill="white"/>
+<path d="M5076,5888 L5100,5888 M5088,5876 L5088,5900 " stroke="black"/>
+<path d="M5152,5312 L5152,5888 " stroke="black"/>
+<rect x="5136" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5152" y="5312">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="5136" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5152" y="5888">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5152" y="5908">0.001</text>
+<path d="M5152,4672 L5152,5248 " stroke="black"/>
+<circle cx="5152" cy="4672" r="12" stroke="none" fill="black"/>
+<circle cx="5152" cy="5248" r="12" stroke="black" fill="white"/>
+<path d="M5140,5248 L5164,5248 M5152,5236 L5152,5260 " stroke="black"/>
+<path d="M5216,4672 L5216,5248 " stroke="black"/>
+<rect x="5200" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5216" y="4672">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<rect x="5200" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5216" y="5248">DEP<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5216" y="5268">0.001</text>
+<path d="M4868,40 L4868,32 L5244,32 L5244,40 " stroke="black" fill="none"/>
+<path d="M4868,6648 L4868,6656 L5244,6656 L5244,6648 " stroke="black" fill="none"/>
+<rect x="5264" y="6512" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5280" y="6528">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5280" y="6548">0.001</text>
+<rect x="5264" y="6384" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5280" y="6400">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5280" y="6420">0.001</text>
+<rect x="5264" y="5872" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5280" y="5888">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5280" y="5908">0.001</text>
+<rect x="5264" y="5232" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5280" y="5248">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5280" y="5268">0.001</text>
+<rect x="5328" y="6512" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5344" y="6528" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5344" y="6508">rec[16]</text>
+<rect x="5328" y="6384" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5344" y="6400" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5344" y="6380">rec[17]</text>
+<rect x="5328" y="5872" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5344" y="5888" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5344" y="5868">rec[18]</text>
+<rect x="5328" y="5232" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5344" y="5248" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5344" y="5228">rec[19]</text>
+<rect x="5392" y="6512" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5504" y="6528">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="6548">coords=(0,4,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="6508">D16 = rec[16]*rec[8]</text>
+<rect x="5392" y="6384" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5504" y="6400">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="6420">coords=(1,4,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="6380">D17 = rec[17]*rec[9]</text>
+<rect x="5392" y="5872" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5504" y="5888">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="5908">coords=(2,4,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="5868">D18 = rec[18]*rec[10]</text>
+<rect x="5392" y="5232" width="224" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5504" y="5248">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="5268">coords=(3,4,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5504" y="5228">D19 = rec[19]*rec[11]</text>
+<path d="M5252,40 L5252,32 L5628,32 L5628,40 " stroke="black" fill="none"/>
+<path d="M5252,6648 L5252,6656 L5628,6656 L5628,6648 " stroke="black" fill="none"/>
+<rect x="5648" y="6576" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5664" y="6592">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5664" y="6612">0.001</text>
+<rect x="5648" y="6448" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5664" y="6464">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5664" y="6484">0.001</text>
+<rect x="5648" y="5808" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5664" y="5824">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5664" y="5844">0.001</text>
+<rect x="5648" y="5296" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5664" y="5312">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5664" y="5332">0.001</text>
+<rect x="5648" y="4656" width="32" height="32" stroke="black" fill="pink"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="12" x="5664" y="4672">ERR<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="10" stroke="red" x="5664" y="4692">0.001</text>
+<rect x="5712" y="6576" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5728" y="6592" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5728" y="6572">rec[20]</text>
+<rect x="5712" y="6448" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5728" y="6464" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5728" y="6444">rec[21]</text>
+<rect x="5712" y="5808" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5728" y="5824" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5728" y="5804">rec[22]</text>
+<rect x="5712" y="5296" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5728" y="5312" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5728" y="5292">rec[23]</text>
+<rect x="5712" y="4656" width="32" height="32" stroke="black" fill="black"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="30" x="5728" y="4672" fill="white">M</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5728" y="4652">rec[24]</text>
+<rect x="5776" y="6448" width="352" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5952" y="6464">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="6484">coords=(0,5,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="6444">D20 = rec[20]*rec[21]*rec[16]*rec[12]</text>
+<rect x="5776" y="5808" width="352" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5952" y="5824">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="5844">coords=(1,5,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="5804">D21 = rec[21]*rec[22]*rec[17]*rec[13]</text>
+<rect x="5776" y="5296" width="352" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5952" y="5312">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="5332">coords=(2,5,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="5292">D22 = rec[22]*rec[23]*rec[18]*rec[14]</text>
+<rect x="5776" y="4656" width="352" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5952" y="4672">DETECTOR</text>
+<text dominant-baseline="hanging" text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="4692">coords=(3,5,0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5952" y="4652">D23 = rec[23]*rec[24]*rec[19]*rec[15]</text>
+<rect x="5776" y="6576" width="160" height="32" stroke="black" fill="lightgray"/>
+<text dominant-baseline="central" text-anchor="middle" font-family="monospace" font-size="16" x="5856" y="6592">OBS_INCLUDE(0)</text>
+<text text-anchor="middle" font-family="monospace" font-size="8" x="5856" y="6572">L0 *= rec[20]</text>
+<path d="M5636,40 L5636,32 L6140,32 L6140,40 " stroke="black" fill="none"/>
+<path d="M5636,6648 L5636,6656 L6140,6656 L6140,6648 " stroke="black" fill="none"/>
+</svg>
