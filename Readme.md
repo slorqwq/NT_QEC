@@ -110,11 +110,14 @@ python main_controller.py
 If you use this code or data in your research, please cite:
 
 ```bibtex
-@article{Liou2026MeasurementOverhead,
-  author  = {Pei-Hao Liou and Hsin-Yu Yao and Ching-Yi Lai},
-  title   = {Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations},
-  year    = {2026},
-  note    = {Manuscript submitted for publication}
+@misc{LYL26,
+      title={Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations}, 
+      author={Pei-Hao Liou and Hsin-Yu Yao and Ching-Yi Lai},
+      year={2026},
+      eprint={2612.36532},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2612.36532}, 
 }
 ```
 
